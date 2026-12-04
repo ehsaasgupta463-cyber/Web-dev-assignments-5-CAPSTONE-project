@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Campus Bite - discover delicious food around campus.">
+  <title>Campus Bite | Your Campus, Your Cravings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Campus Bite home"><span class="brand-mark">C</span><span>campus<span class="brand-accent">bite.</span></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#menu">Explore menu</a>
+        <a href="#how">How it works</a>
+        <a href="#offers">Offers</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="login-link" href="#contact">Log in</a>
+        <a class="btn btn-dark btn-small" href="#menu">Order now <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> MADE FOR CAMPUS LIFE</div>
+          <h1>Your break.<br><span>Your bite.</span><br>Your way.</h1>
+          <p class="hero-text">Skip the queue, not the good food. Discover your campus favourites and make every break delicious.</p>
+          <div class="hero-actions">
+            <a class="btn btn-orange" href="#menu">Explore the menu <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#how">How it works <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true"><span>😎</span><span>😊</span><span>🤓</span></div>
+            <div><strong>Made for hungry students</strong><small>Good food. Less waiting.</small></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-main">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1000&q=85" alt="Freshly baked pizza topped with vegetables">
+          </div>
+          <div class="floating-card order-float"><span class="float-icon">⚡</span><div><strong>Quick & easy</strong><small>Order before your break</small></div></div>
+          <div class="floating-card rating-float"><span class="star">★</span><div><strong>Student favourites</strong><small>Picked for your cravings</small></div></div>
+          <div class="hero-sticker">GOOD<br>MOOD<br>FOOD <span>✳</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>THE CAMPUS FOOD EXPERIENCE</span><span class="hero-line"></span><span>FRESH • FAST • FUSS-FREE</span>
+      </div>
+    </section>
+
+    <section class="quick-search" aria-label="Find food">
+      <div class="container search-panel">
+        <div class="search-intro"><span class="search-icon">⌕</span><div><strong>What are you craving?</strong><small>Find something delicious for your break.</small></div></div>
+        <form class="search-form" action="#menu">
+          <label class="sr-only" for="food-search">Search food</label>
+          <input id="food-search" type="search" placeholder="Search pizza, coffee, rolls...">
+          <label class="sr-only" for="food-category">Choose category</label>
+          <select id="food-category" name="category"><option>All categories</option><option>Pizza & sides</option><option>Rolls & wraps</option><option>Coffee & shakes</option><option>Snacks</option></select>
+          <button class="btn btn-dark" type="submit">Find food <span>→</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section categories-section">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</span><h2>Pick your <span>craving.</span></h2></div>
+          <p>From quick coffee runs to full-on food breaks, there's something waiting for you.</p>
+        </div>
+        <div class="category-grid">
+          <a class="category-card cat-orange" href="#menu"><span class="category-emoji">🍕</span><strong>Pizza & sides</strong><small>Cheesy goodness</small><span class="category-arrow">↗</span></a>
+          <a class="category-card cat-yellow" href="#menu"><span class="category-emoji">🌯</span><strong>Rolls & wraps</strong><small>Wrapped happiness</small><span class="category-arrow">↗</span></a>
+          <a class="category-card cat-green" href="#menu"><span class="category-emoji">☕</span><strong>Coffee</strong><small>Power your day</small><span class="category-arrow">↗</span></a>
+          <a class="category-card cat-pink" href="#menu"><span class="category-emoji">🥤</span><strong>Shakes</strong><small>Cool down, campus</small><span class="category-arrow">↗</span></a>
+          <a class="category-card cat-blue" href="#menu"><span class="category-emoji">🍟</span><strong>Quick bites</strong><small>Snack o'clock</small><span class="category-arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-heading menu-heading">
+          <div><span class="eyebrow">THE CROWD-PLEASERS</span><h2>What's cooking <span>today?</span></h2></div>
+          <a class="text-link" href="#contact">View full menu <span>↗</span></a>
+        </div>
+        <div class="menu-toolbar">
+          <div class="filter-pills" aria-label="Menu filters"><button class="filter-pill active" type="button">All items</button><button class="filter-pill" type="button">Bestsellers</button><button class="filter-pill" type="button">Veg</button><button class="filter-pill" type="button">Under ₹100</button></div>
+          <span class="menu-count">Showing 6 favourites</span>
+        </div>
+        <div class="food-grid">
+          <article class="food-card">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=700&q=80" alt="Classic vegetable pizza"><span class="food-tag">STUDENT FAVOURITE</span><button class="heart-btn" aria-label="Save Classic Pizza" type="button">♡</button></div>
+            <div class="food-info"><div class="food-title"><h3>Classic Veg Pizza</h3><span class="price">₹149</span></div><p>Loaded with veggies, cheese and good vibes.</p><div class="food-meta"><span>🍕 Pizza</span><span>★ 4.8</span></div><button class="add-btn" type="button">Add to order <span>+</span></button></div>
+          </article>
+          <article class="food-card">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=80" alt="Freshly prepared vegetable wrap"><span class="food-tag tag-green">QUICK BITE</span><button class="heart-btn" aria-label="Save Veg Roll" type="button">♡</button></div>
+            <div class="food-info"><div class="food-title"><h3>Paneer Tikka Roll</h3><span class="price">₹89</span></div><p>Soft wrap, spicy paneer, zero boring bites.</p><div class="food-meta"><span>🌯 Rolls</span><span>★ 4.7</span></div><button class="add-btn" type="button">Add to order <span>+</span></button></div>
+          </article>
+          <article class="food-card">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="Iced coffee in a glass"><span class="food-tag tag-blue">ENERGY BOOST</span><button class="heart-btn" aria-label="Save Iced Coffee" type="button">♡</button></div>
+            <div class="food-info"><div class="food-title"><h3>Chilled Iced Coffee</h3><span class="price">₹79</span></div><p>Your assignment partner, but make it coffee.</p><div class="food-meta"><span>☕ Coffee</span><span>★ 4.9</span></div><button class="add-btn" type="button">Add to order <span>+</span></button></div>
+          </article>
+          <article class="food-card">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=80" alt="Chocolate milkshake topped with cream"><span class="food-tag tag-pink">SWEET TREAT</span><button class="heart-btn" aria-label="Save Chocolate Shake" type="button">♡</button></div>
+            <div class="food-info"><div class="food-title"><h3>Chocolate Shake</h3><span class="price">₹99</span></div><p>Thick, chocolatey and totally worth the break.</p><div class="food-meta"><span>🥤 Shakes</span><span>★ 4.8</span></div><button class="add-btn" type="button">Add to order <span>+</span></button></div>
+          </article>
+          <article class="food-card">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80" alt="Crispy golden french fries"><span class="food-tag tag-green">CRUNCH TIME</span><button class="heart-btn" aria-label="Save French Fries" type="button">♡</button></div>
+            <div class="food-info"><div class="food-title"><h3>Masala French Fries</h3><span class="price">₹69</span></div><p>Crispy fries tossed in a desi masala mix.</p><div class="food-meta"><span>🍟 Sides</span><span>★ 4.6</span></div><button class="add-btn" type="button">Add to order <span>+</span></button></div>
+          </article>
+          <article class="food-card">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1571066811602-716837d681de?auto=format&fit=crop&w=700&q=80" alt="Toasted garlic bread with herbs"><span class="food-tag tag-blue">GOLDEN & CRISPY</span><button class="heart-btn" aria-label="Save Garlic Bread" type="button">♡</button></div>
+            <div class="food-info"><div class="food-title"><h3>Cheesy Garlic Bread</h3><span class="price">₹109</span></div><p>Buttery, garlicky and extra cheesy.</p><div class="food-meta"><span>🧄 Sides</span><span>★ 4.7</span></div><button class="add-btn" type="button">Add to order <span>+</span></button></div>
+          </article>
+        </div>
+        <p class="demo-note">*Menu items and prices are sample content for this college project.</p>
+      </div>
+    </section>
+
+    <section class="feature-band" id="how">
+      <div class="container feature-layout">
+        <div class="feature-copy"><span class="eyebrow light-eyebrow">MORE BREAK. LESS QUEUE.</span><h2>Your break is short.<br><span>Ordering should be too.</span></h2><p>Campus Bite is designed around the student routine: discover the menu, plan your order and spend less time waiting around.</p><a href="#contact" class="btn btn-cream">Get in touch <span>→</span></a></div>
+        <div class="steps">
+          <article class="step-card"><span class="step-number">01</span><span class="step-icon">🔎</span><div><h3>Explore</h3><p>Browse food options and find your campus favourite.</p></div></article>
+          <article class="step-card"><span class="step-number">02</span><span class="step-icon">🧾</span><div><h3>Plan your order</h3><p>Choose what you want before the rush begins.</p></div></article>
+          <article class="step-card"><span class="step-number">03</span><span class="step-icon">😋</span><div><h3>Enjoy your break</h3><p>Pick up your food and get back to what matters.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section offers-section" id="offers">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow">A LITTLE EXTRA HAPPINESS</span><h2>Good food. <span>Good deals.</span></h2></div><p>Because student life deserves a few tasty perks.</p></div>
+        <div class="offer-grid">
+          <article class="offer-card offer-yellow"><span class="offer-icon">🎓</span><div><span class="offer-kicker">CAMPUS SPECIAL</span><h3>Student combo</h3><p>Pair a quick bite with your favourite drink.</p></div><span class="offer-scribble">YUM!</span></article>
+          <article class="offer-card offer-pink"><span class="offer-icon">👯</span><div><span class="offer-kicker">BETTER TOGETHER</span><h3>Bring your crew</h3><p>Food breaks are better when shared.</p></div><span class="offer-scribble">+1</span></article>
+          <article class="offer-card offer-green"><span class="offer-icon">⏱️</span><div><span class="offer-kicker">BEAT THE RUSH</span><h3>Plan ahead</h3><p>Check out the menu before your break.</p></div><span class="offer-scribble">GO!</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="container review-layout">
+        <div class="review-intro"><span class="eyebrow">CAMPUS CHATTER</span><h2>Don't just take<br><span>our word for it.</span></h2><p>A few words from the people who make campus life what it is.</p><div class="review-score"><strong>4.8<span>/5</span></strong><div><span class="stars">★★★★★</span><small>Sample student rating</small></div></div></div>
+        <div class="review-cards">
+          <article class="review-card"><div class="stars">★★★★★</div><p>“The menu looks simple to browse. I love that I can decide what I want before heading out.”</p><div class="review-person"><span class="person-avatar">A</span><div><strong>Aarav M.</strong><small>First-year student</small></div></div></article>
+          <article class="review-card review-card-offset"><div class="stars">★★★★★</div><p>“A campus food experience that actually understands how short our breaks can be!”</p><div class="review-person"><span class="person-avatar avatar-coral">S</span><div><strong>Simran K.</strong><small>Student</small></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-panel">
+        <div><span class="eyebrow light-eyebrow">LET'S MAKE CAMPUS BITTER? NEVER.</span><h2>Have a craving<br>or an idea?</h2><p>Send us a message. We'd love to hear what you'd like to see on the menu.</p><div class="contact-details"><span>✉ hello@campusbite.example</span><span>📍 Your campus food corner</span></div></div>
+        <form class="contact-form" action="#" method="get">
+          <div class="form-row"><div class="form-field"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="e.g. Alex Sharma" required></div><div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div></div>
+          <div class="form-field"><label for="subject">What's this about?</label><select id="subject" name="subject" required><option value="">Choose a topic</option><option>Menu suggestion</option><option>Feedback</option><option>General question</option></select></div>
+          <div class="form-field"><label for="message">Your message</label><textarea id="message" name="message" rows="4" placeholder="Tell us what's on your mind..." required></textarea></div>
+          <button class="btn btn-orange form-submit" type="submit">Send message <span>→</span></button>
+          <small class="form-note">Demo form for the Lab 5 static website assignment.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-light" href="#home"><span class="brand-mark">C</span><span>campus<span class="brand-accent">bite.</span></span></a><p>Your campus. Your cravings. Your bite.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="#menu">Menu</a><a href="#offers">Offers</a><a href="#how">How it works</a></div><div><strong>Say hello</strong><a href="#contact">Contact</a><a href="#reviews">Student stories</a><a href="#home">Back to top ↑</a></div></div>
+      <div class="footer-social"><strong>Follow the flavour</strong><div class="social-icons"><a href="#contact" aria-label="Instagram">ig</a><a href="#contact" aria-label="LinkedIn">in</a><a href="#contact" aria-label="Email">@</a></div></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Campus Bite. Made for a college project.</span><span>Built with HTML5 & CSS3</span></div>
+  </footer>
+</body>
+</html>
